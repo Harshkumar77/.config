@@ -82,6 +82,7 @@ cairomm-1.16
 cameractrls
 cantarell-fonts
 catfish
+cblas
 ccache
 cdparanoia
 celluloid
@@ -151,6 +152,7 @@ e2fsprogs
 ecryptfs-utils
 efibootmgr
 efivar
+eigen
 electron39
 electron42
 elementary-icon-theme
@@ -198,6 +200,7 @@ foomatic-db-ppds
 freeglut
 freerdp
 freetype2
+frei0r-plugins
 fribidi
 ftgl
 fuse-common
@@ -207,6 +210,7 @@ fvm
 fzf
 galculator
 garcon
+gavl
 gawk
 gc
 gcc
@@ -418,6 +422,7 @@ kwidgetsaddons
 kwindowsystem
 kxmlgui
 l-smash
+ladspa
 lame
 lapack
 lcms2
@@ -954,10 +959,12 @@ mjpegtools
 mkinitcpio
 mkinitcpio-busybox
 mkinitcpio-openswap
+mlt
 mobile-broadband-provider-info
 modemmanager
 modemmanager-qt
 mousepad
+movit
 mpdecimal
 mpfr
 mpg123
@@ -1016,6 +1023,7 @@ oniguruma
 openal
 openconnect
 opencore-amr
+opencv
 openexr
 openh264
 openjpeg2
@@ -1257,6 +1265,7 @@ qt5-x11extras
 qt5ct
 qt6-5compat
 qt6-base
+qt6-charts
 qt6-connectivity
 qt6-declarative
 qt6-imageformats
@@ -1271,6 +1280,7 @@ qt6-translations
 qt6-wayland
 qt6-webchannel
 qt6-webengine
+qt6-websockets
 qt6ct
 qtkeychain-qt6
 raptor
@@ -1319,6 +1329,7 @@ serd
 shaderc
 shadow
 shared-mime-info
+shotcut
 signon-kwallet-extension
 signon-plugin-oauth2
 signon-ui
@@ -1431,6 +1442,7 @@ v4l-utils
 vala
 vapoursynth
 variety
+verdict
 vid.stab
 viewnior
 vifm
