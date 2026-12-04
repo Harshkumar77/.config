@@ -89,8 +89,10 @@ celluloid
 cfitsio
 chromaprint
 cifs-utils
+cjson
 ckbcomp
 clang
+clang-libs
 clipmenu
 clipnotify
 clucene
@@ -274,6 +276,7 @@ gpgme
 gpgmepp
 gpm
 graphene
+graphicsmagick
 graphite
 graphviz
 grep
@@ -657,6 +660,7 @@ libmatio
 libmatroska
 libmbim
 libmd
+libmediainfo
 libmfx
 libmicrodns
 libmicrohttpd
@@ -740,6 +744,7 @@ libraw1394
 libreoffice-still
 libresidfp
 librevenge
+librist
 librsvg
 libsamplerate
 libsasl
@@ -855,6 +860,7 @@ libxvmc
 libxxf86vm
 libyaml
 libyuv
+libzen
 libzip
 libzmf
 licenses
@@ -879,6 +885,7 @@ linux-meta
 linux61
 linux612
 linux618
+linux73
 lirc
 litehtml
 live-media
@@ -886,6 +893,7 @@ lld
 llhttp
 llvm
 llvm-libs
+llvm-lit
 llvm20-libs
 llvm21-libs
 llvm22-libs
@@ -934,6 +942,7 @@ manjaro-xfce-settings
 manjaro-zsh-config
 mariadb-libs
 matcha-gtk-theme
+mbedtls3
 md4c
 mdadm
 media-player-info
@@ -953,6 +962,7 @@ mhwd-nvidia-470xx
 mhwd-nvidia-580xx
 micro
 miniaudio
+ministream
 miniupnpc
 minizip
 mjpegtools
@@ -1030,6 +1040,7 @@ openjpeg2
 openjph
 openssh
 openssl
+openssl-3
 openvpn
 opus
 opusfile
@@ -1164,6 +1175,7 @@ python-decorator
 python-distro
 python-docopt
 python-docutils
+python-filelock
 python-flask
 python-flask-cors
 python-geoip
