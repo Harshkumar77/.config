@@ -903,6 +903,7 @@ localsearch
 logrotate
 lpsolve
 lsb-release
+lsof
 lua
 lua-luarocks
 lua51
