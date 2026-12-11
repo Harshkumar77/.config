@@ -7,7 +7,7 @@ const keys: Keys = {
   modTabMode: "alternative",
   singleTapMod: false,
   titleBarEnabled: false,
-  keyboardNative: true,
+  keyboardNative: false,
 }
 
 
