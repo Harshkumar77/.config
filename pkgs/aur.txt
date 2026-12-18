@@ -47,6 +47,7 @@ tetrigo-bin
 tiv
 tlauncher-installer
 trek
+udev-usb-sync
 vibrant-cli
 vifm-devicons-git
 vifmimg-git

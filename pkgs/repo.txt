@@ -1435,7 +1435,6 @@ tumbler
 twolame
 tzdata
 uchardet
-udev-usb-sync
 udiskie
 udisks2
 ueberzug
