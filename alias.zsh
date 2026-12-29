@@ -92,6 +92,11 @@ media() {
     mpv /tmp/aa.m3u
 }
 
+crdownload() {
+    (fd . ~ -e crdownload | sort) > /tmp/aa.m3u
+    mpv /tmp/aa.m3u
+}
+
 mpv-video() {
     (fd -e mkv -e mp4 -e mp3 -e m4b -e mkv.part -e mp3.part -e mp4.part) > playlist.m3u
     xdg-open playlist.m3u
