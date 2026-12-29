@@ -94,7 +94,7 @@ media() {
 
 crdownload() {
     (fd . ~ -e crdownload | sort) > /tmp/aa.m3u
-    mpv /tmp/aa.m3u
+    mpv --fullscreen --no-keep-open /tmp/aa.m3u
 }
 
 mpv-video() {
